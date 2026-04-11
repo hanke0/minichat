@@ -1,4 +1,4 @@
-import { channels, safeGetRequestUser } from "@/pages/api/_lib"
+import { channels, safeGetRequestUser } from "@/lib/server/api-shared"
 import type { NextApiRequest, NextApiResponse } from "next"
 
 export default function handle(

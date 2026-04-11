@@ -1,6 +1,6 @@
 
 // Next.js API route support: https://nextjs.org/docs/api-routes/introduction
-import { channels, safeGetRequestUser } from "@/pages/api/_lib";
+import { channels, safeGetRequestUser } from "@/lib/server/api-shared";
 import { Message } from "@/lib/types";
 import type { NextApiRequest, NextApiResponse } from "next";
 
